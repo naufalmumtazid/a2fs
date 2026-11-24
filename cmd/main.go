@@ -4,26 +4,29 @@ import (
 	"log/slog"
 	"os"
 
+	"github.com/gin-gonic/gin"
+	"github.com/joho/godotenv"
+	"github.com/naufalmumtazid/a2fs/internal/idx"
 	"github.com/naufalmumtazid/a2fs/internal/repository"
 )
 
-// "github.com/gin-gonic/gin"
-
 func main() {
-	// r := gin.Default()
+	err := godotenv.Load()
+	if err != nil {
+		slog.Error("ENV Error", "", err)
+		return
+	}
 
-	// r.GET("/ping", func(c *gin.Context) {
-	// 	c.JSON(http.StatusOK, gin.H{
-	// 		"message": "pong",
-	// 	})
-	// })
-
-	// r.Run()
-	repository.Connect("internal/repository/a2fs.db?_pragma=foreign_keys(1)")
+	repository.Connect(os.Getenv("DB_DSN"))
 	logger := slog.New(slog.NewJSONHandler(os.Stdout, &slog.HandlerOptions{
 		Level:     slog.LevelDebug,
 		AddSource: true,
 	}))
 
 	slog.SetDefault(logger)
+
+	r := gin.Default()
+	idx.RegisterRoutes(r)
+
+	r.Run()
 }

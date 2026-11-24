@@ -1,6 +1,6 @@
 'use client';
 
-import { useState, useMemo } from 'react';
+import { useState, useMemo, useEffect } from 'react';
 import Link from 'next/link';
 import { useParams, useRouter } from 'next/navigation';
 import { useMarketData } from '@/context/MarketProvider';
@@ -40,6 +40,9 @@ function StockDetailContent({ s }) {
   const [rg, setRg] = useState('1Y');
   const [ma, setMa] = useState(true);
   const [stm, setStm] = useState('Income statement');
+  const [financeOpen, setFinanceOpen] = useState(false);
+  const [financeMin, setFinanceMin] = useState(false);
+  const [candles, setCandles] = useState([]);
   const [, n, st] = RANGES.find((r) => r[0] === rg);
 
   const ser = useMemo(() => series(s.code, s.price, n, st), [s.code, rg, Math.round(s.price / tick(s.price))]);
@@ -55,6 +58,17 @@ function StockDetailContent({ s }) {
     ['Market', [['Market cap', 'Rp ' + nf(s.mcap) + ' T'], ['52W High', nf(s.price * 1.18)], ['52W Low', nf(s.price * 0.74)], ['Volume', nf(s.vol / 100) + ' lot']]],
   ];
   const news = NEWS.filter((x) => x.codes.includes(s.code));
+
+  useEffect(() => {
+    const range = rg === '1M' ? '1mo' : rg === '3M' ? '3mo' : rg === '6M' ? '6mo' : rg === '1Y' ? '1y' : rg === '5Y' ? '5y' : '10y';
+    const interval = rg === '5Y' || rg === '10Y' ? '1wk' : '1d';
+    let active = true;
+    fetch(`/api/yahoo/${encodeURIComponent(s.code)}?range=${range}&interval=${interval}`)
+      .then((r) => r.ok ? r.json() : Promise.reject(new Error('Yahoo unavailable')))
+      .then((data) => { if (active && data.candles?.length) setCandles(data.candles); })
+      .catch(() => { if (active) setCandles([]); });
+    return () => { active = false; };
+  }, [s.code, rg]);
 
   return (
     <div className="flex-1 scroll shrink0 p-1 flex flex-col gap-1">
@@ -85,14 +99,15 @@ function StockDetailContent({ s }) {
         }
       >
         <div className="p-2">
-          <Chart key={s.code + rg} c={ser.c} v={ser.v} step={st} h={440} ma={ma} />
+          <Chart key={s.code + rg} c={ser.c} v={ser.v} candles={candles} step={st} h={440} ma={ma} drawingId={s.code} editable />
         </div>
       </Win>
 
       <div className="flex gap-1 border-b border-[var(--line)]">
-        {['Overview', 'Financials', 'News'].map((t) => (
+        {['Overview', 'News'].map((t) => (
           <button key={t} className={'tab ' + (tab === t ? 'on' : '')} onClick={() => setTab(t)}>{t}</button>
         ))}
+        <button className={'tab ' + (financeOpen ? 'on' : '')} onClick={() => { setFinanceOpen(true); setFinanceMin(false); }}>Financials</button>
       </div>
 
       {tab === 'Overview' && (
@@ -114,48 +129,37 @@ function StockDetailContent({ s }) {
         </div>
       )}
 
-      {tab === 'Financials' && (
-        <Win title="10-year financial data" right="Rp billion, annual (dummy)">
-          <div className="p-2 flex gap-1 flex-wrap">
-            {Object.keys(STMT).map((k) => (
-              <button key={k} className={'btn ' + (stm === k ? 'on' : '')} onClick={() => setStm(k)}>{k}</button>
-            ))}
-          </div>
-          {/* Horizontal scroll for the number-heavy table */}
-          <div className="xs">
-            <table className="fin">
-              <thead>
-                <tr>
-                  <th className="l">Item</th>
-                  {F.map((d) => <th key={d.y}>{d.y}</th>)}
-                </tr>
-              </thead>
-              <tbody>
-                {STMT[stm].map(([label, key, dec]) => (
-                  <tr key={key} className="border-t border-[var(--line)]">
-                    <td className="l dim">{label}</td>
-                    {F.map((d) => (
-                      <td key={d.y} className={d[key] < 0 ? 'down' : ''}>{dec ? f2(d[key]) : nf(d[key])}</td>
-                    ))}
-                  </tr>
-                ))}
-              </tbody>
-            </table>
-          </div>
-          <div className="p-3">
-            <div className="dim mb-1">
-              Revenue <span className="text-[#7a7a7a]">■</span> and net income <span className="up">■</span>, 2016–2025
-            </div>
-            <Bars data={F} />
-          </div>
-        </Win>
-      )}
-
       {tab === 'News' && (
         <Win title={'News ' + s.code}>
           {(news.length ? news : NEWS.slice(0, 3)).map((x) => <NewsItem key={x.id} n={x} />)}
           {!news.length && <div className="p-3 dim">No news specific to {s.code} yet. Showing the latest market news.</div>}
         </Win>
+      )}
+
+      {financeOpen && (
+        <div className="win fixed right-3 bottom-10 z-30 w-[min(680px,calc(100vw-24px))] max-h-[70vh] shadow-2xl" style={{ boxShadow: '0 12px 40px rgba(0,0,0,.75)' }}>
+          <div className="wt items-center">
+            <span>10-year financial data · Rp billion</span>
+            <div className="flex gap-1">
+              <button className="btn" onClick={() => setFinanceMin(!financeMin)}>{financeMin ? 'Expand' : 'Minimize'}</button>
+              <button className="btn" onClick={() => setFinanceOpen(false)}>×</button>
+            </div>
+          </div>
+          {!financeMin && (
+            <>
+              <div className="p-2 flex gap-1 flex-wrap">
+                {Object.keys(STMT).map((k) => <button key={k} className={'btn ' + (stm === k ? 'on' : '')} onClick={() => setStm(k)}>{k}</button>)}
+              </div>
+              <div className="xs scroll max-h-[42vh]">
+                <table className="fin">
+                  <thead><tr><th className="l">Item</th>{F.map((d) => <th key={d.y}>{d.y}</th>)}</tr></thead>
+                  <tbody>{STMT[stm].map(([label, key, dec]) => <tr key={key} className="border-t border-[var(--line)]"><td className="l dim">{label}</td>{F.map((d) => <td key={d.y} className={d[key] < 0 ? 'down' : ''}>{dec ? f2(d[key]) : nf(d[key])}</td>)}</tr>)}</tbody>
+                </table>
+              </div>
+              <div className="p-3"><Bars data={F} /></div>
+            </>
+          )}
+        </div>
       )}
     </div>
   );

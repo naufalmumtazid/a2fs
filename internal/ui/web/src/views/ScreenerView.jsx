@@ -33,6 +33,7 @@ export default function ScreenerView() {
   const [show, setShow] = useState(false);
   const [q, setQ] = useState('');
   const [sort, setSort] = useState({ k: 'mcap', d: -1 });
+  const [columns, setColumns] = useState(() => typeof window !== 'undefined' ? localStorage.getItem('screener-columns') || '1' : '1');
 
   const rows = useMemo(
     () =>
@@ -89,10 +90,28 @@ export default function ScreenerView() {
           </span>
         ))}
         <span className="ml-auto dim">{rows.length} of {stocks.length} stocks</span>
+        <div className="flex gap-1">
+          <button className={'btn ' + (columns === '1' ? 'on' : '')} onClick={() => { setColumns('1'); localStorage.setItem('screener-columns', '1'); }} title="One column">▯</button>
+          <button className={'btn ' + (columns === '2' ? 'on' : '')} onClick={() => { setColumns('2'); localStorage.setItem('screener-columns', '2'); }} title="Two columns">▥</button>
+        </div>
       </div>
 
       <Win title="Stock list" right="Click a row for details" className="flex-1">
         <div className="scroll flex-1">
+          {columns === '2' ? (
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-1 p-1">
+              {rows.map((s) => {
+                const c = clsOf(s.price, s.prev);
+                return (
+                  <button key={s.code} className="win text-left p-3 hover:bg-[#242424]" onClick={() => onOpen(s.code)}>
+                    <div className="flex justify-between gap-2"><span className={'text-white font-semibold ' + c}>{s.code}</span><span className={c}>{sg(s.chg)}%</span></div>
+                    <div className="text-sm mt-1">{s.name}</div>
+                    <div className="grid grid-cols-2 gap-x-4 mt-2 dim"><span>Price <b className="text-white">{nf(s.price)}</b></span><span>PER <b className="text-white">{s.per > 0 ? f2(s.per) : '-'}</b></span><span>ROE <b className="text-white">{f2(s.roe)}%</b></span><span>Div <b className="text-white">{f2(s.dy)}%</b></span></div>
+                  </button>
+                );
+              })}
+            </div>
+          ) : (
           <table>
             <thead>
               <tr>
@@ -128,6 +147,7 @@ export default function ScreenerView() {
               )}
             </tbody>
           </table>
+          )}
         </div>
       </Win>
 

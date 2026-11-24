@@ -14,22 +14,6 @@ import (
 	"github.com/go-rod/rod"
 )
 
-// ReportTarget holds the target URL and its metadata
-type ReportTarget struct {
-	URL     string
-	Quarter string
-	Year    int
-}
-
-// ReportResult holds the scraping result for a single report
-type ReportResult struct {
-	URL     string
-	Quarter string
-	Year    int
-	Status  string
-	Data    *zip.Reader
-}
-
 var (
 	cachedCookies []*http.Cookie
 	cookieTime    time.Time
