@@ -1,0 +1,1841 @@
+{
+ "AccruedStrippingCosts": [
+  "balance_sheet"
+ ],
+ "AdditionalPaidInCapital": [
+  "balance_sheet"
+ ],
+ "AdditionalPaidInCapitalMember": [
+  "equity_changes"
+ ],
+ "AdjustmentsAbstract": [
+  "equity_changes"
+ ],
+ "AdvancesInCapitalStock": [
+  "balance_sheet"
+ ],
+ "AdvancesInCapitalStockMember": [
+  "equity_changes"
+ ],
+ "AircraftMaintenanceReserveFunds": [
+  "balance_sheet"
+ ],
+ "AllocationForGeneralReserves": [
+  "equity_changes"
+ ],
+ "AppropriatedRetainedEarnings": [
+  "balance_sheet"
+ ],
+ "AppropriatedRetainedEarningsMember": [
+  "equity_changes"
+ ],
+ "Assets": [
+  "balance_sheet"
+ ],
+ "AssetsAbstract": [
+  "balance_sheet"
+ ],
+ "BalanceBeforeRestatementAtBeginningOfPeriod": [
+  "equity_changes"
+ ],
+ "BasicEarningsLossPerShareFromContinuingOperations": [
+  "income_statement"
+ ],
+ "BasicEarningsLossPerShareFromDiscontinuedOperations": [
+  "income_statement"
+ ],
+ "BasicEarningsPerShareAttributableToEquityOwnersOfTheParentEntityAbstract": [
+  "income_statement"
+ ],
+ "CarryingAmountOfNonFinancialAssetLiabilityWhoseAcquisitionOrIncurrenceWasHedgedOnHighlyProbableForecastTransactionAdjustedFromEquityBeforeTax": [
+  "income_statement"
+ ],
+ "CashAdvancesAndLoansMadeToOtherPartiesOtherThanFinancingInstitutions": [
+  "cash_flow"
+ ],
+ "CashAndCashEquivalentOfDeconsolidatedSubsidiaries": [
+  "cash_flow"
+ ],
+ "CashAndCashEquivalents": [
+  "balance_sheet"
+ ],
+ "CashAndCashEquivalentsCashFlows": [
+  "cash_flow"
+ ],
+ "CashFlowsFromFinancingActivitiesAbstract": [
+  "cash_flow"
+ ],
+ "CashFlowsFromInvestingActivitiesAbstract": [
+  "cash_flow"
+ ],
+ "CashFlowsFromOperatingActivitiesAbstract": [
+  "cash_flow"
+ ],
+ "CashGeneratedFromUsedInOperations": [
+  "cash_flow"
+ ],
+ "CashPaymentsFromOperatingActivitiesAbstract": [
+  "cash_flow"
+ ],
+ "CashReceiptsFromOperatingActivitiesAbstract": [
+  "cash_flow"
+ ],
+ "CashReceiptsFromTheRepaymentOfAdvancesAndLoansMadeToOtherPartiesOtherThanFinancing": [
+  "cash_flow"
+ ],
+ "ChangesInNonControllingInterestsDueToAcquisitionOfSubsidiaries": [
+  "equity_changes"
+ ],
+ "ChangesInNonControllingInterestsDueToDisposalOfADiscontinuedOperation": [
+  "equity_changes"
+ ],
+ "ChangesInNonControllingInterestsDueToDisposalOfSubsidiaries": [
+  "equity_changes"
+ ],
+ "ChangesInNonControllingInterestsDueToEstablishmentOfSubsidiaries": [
+  "equity_changes"
+ ],
+ "ChangesInNonControllingInterestsDueToOtherTransactionsWithNonControllingInterests": [
+  "equity_changes"
+ ],
+ "ChangesInNonControllingInterestsDueToPartialDisposalOfInterestsInSubsidiariesWithoutLossOfControl": [
+  "equity_changes"
+ ],
+ "CoinsuranceLiabilities": [
+  "balance_sheet"
+ ],
+ "CommonStocks": [
+  "balance_sheet"
+ ],
+ "CommonStocksMember": [
+  "equity_changes"
+ ],
+ "ComponentsOfEquityAxis": [
+  "equity_changes"
+ ],
+ "ComprehensiveIncome": [
+  "income_statement"
+ ],
+ "ComprehensiveIncomeAttributableToAbstract": [
+  "income_statement"
+ ],
+ "ComprehensiveIncomeAttributableToNonControllingInterests": [
+  "income_statement"
+ ],
+ "ComprehensiveIncomeAttributableToParentEntity": [
+  "income_statement"
+ ],
+ "ControllingShareholderInformation": [
+  "dei"
+ ],
+ "ConversionRateAtReportingDateIfPresentationCurrencyIsOtherThanRupiah": [
+  "dei"
+ ],
+ "ConvertibleBonds": [
+  "balance_sheet"
+ ],
+ "CorrectionOfPriorPeriodErrors": [
+  "equity_changes"
+ ],
+ "CostOfSalesAndRevenue": [
+  "income_statement"
+ ],
+ "CurrentAccruedExpenses": [
+  "balance_sheet"
+ ],
+ "CurrentAdvancesAbstract": [
+  "balance_sheet"
+ ],
+ "CurrentAdvancesFromCustomersAbstract": [
+  "balance_sheet"
+ ],
+ "CurrentAdvancesFromCustomersRelatedParties": [
+  "balance_sheet"
+ ],
+ "CurrentAdvancesFromCustomersThirdParties": [
+  "balance_sheet"
+ ],
+ "CurrentAdvancesOnInvestments": [
+  "balance_sheet"
+ ],
+ "CurrentAdvancesOnPurchaseOfPropertyPlantAndEquipment": [
+  "balance_sheet"
+ ],
+ "CurrentAssets": [
+  "balance_sheet"
+ ],
+ "CurrentAssetsAbstract": [
+  "balance_sheet"
+ ],
+ "CurrentBiologicalAssets": [
+  "balance_sheet"
+ ],
+ "CurrentClaimsForTaxRefund": [
+  "balance_sheet"
+ ],
+ "CurrentContractLiabilities": [
+  "balance_sheet"
+ ],
+ "CurrentCustomerReceivablesAbstract": [
+  "balance_sheet"
+ ],
+ "CurrentCustomerReceivablesRelatedParties": [
+  "balance_sheet"
+ ],
+ "CurrentCustomerReceivablesThirdParties": [
+  "balance_sheet"
+ ],
+ "CurrentDeferredMobilisationCosts": [
+  "balance_sheet"
+ ],
+ "CurrentDeferredRevenue": [
+  "balance_sheet"
+ ],
+ "CurrentDeferredStrippingCosts": [
+  "balance_sheet"
+ ],
+ "CurrentDeposits": [
+  "balance_sheet"
+ ],
+ "CurrentDerivativeFinancialAssets": [
+  "balance_sheet"
+ ],
+ "CurrentDueToRelatedParties": [
+  "balance_sheet"
+ ],
+ "CurrentDueToStockholders": [
+  "balance_sheet"
+ ],
+ "CurrentFinanceLeaseReceivables": [
+  "balance_sheet"
+ ],
+ "CurrentFinancialAssetsAbstract": [
+  "balance_sheet"
+ ],
+ "CurrentFinancialAssetsAmortizedCostInvestments": [
+  "balance_sheet"
+ ],
+ "CurrentFinancialAssetsAtFairValueThroughProfitOrLoss": [
+  "balance_sheet"
+ ],
+ "CurrentFinancialAssetsFairValueThroughOtherComprehensiveIncome": [
+  "balance_sheet"
+ ],
+ "CurrentGuarantees": [
+  "balance_sheet"
+ ],
+ "CurrentInventories": [
+  "balance_sheet"
+ ],
+ "CurrentInventoriesAbstract": [
+  "balance_sheet"
+ ],
+ "CurrentLiabilities": [
+  "balance_sheet"
+ ],
+ "CurrentLiabilitiesAbstract": [
+  "balance_sheet"
+ ],
+ "CurrentLivestockInventories": [
+  "balance_sheet"
+ ],
+ "CurrentMaturitiesOfBankLoans": [
+  "balance_sheet"
+ ],
+ "CurrentMaturitiesOfBondsPayable": [
+  "balance_sheet"
+ ],
+ "CurrentMaturitiesOfConsumerFinancingPayables": [
+  "balance_sheet"
+ ],
+ "CurrentMaturitiesOfElectricityPurchasePayables": [
+  "balance_sheet"
+ ],
+ "CurrentMaturitiesOfFinanceLeaseLiabilities": [
+  "balance_sheet"
+ ],
+ "CurrentMaturitiesOfJointOperationsLiabilities": [
+  "balance_sheet"
+ ],
+ "CurrentMaturitiesOfLandAcquisitionLiabilities": [
+  "balance_sheet"
+ ],
+ "CurrentMaturitiesOfLoansFromGovernmentOfTheRepublicOfIndonesia": [
+  "balance_sheet"
+ ],
+ "CurrentMaturitiesOfLongTermLiabilitiesAbstract": [
+  "balance_sheet"
+ ],
+ "CurrentMaturitiesOfMediumTermNotes": [
+  "balance_sheet"
+ ],
+ "CurrentMaturitiesOfNon-BankFinancialInstitutionsLoan": [
+  "balance_sheet"
+ ],
+ "CurrentMaturitiesOfNotesPayable": [
+  "balance_sheet"
+ ],
+ "CurrentMaturitiesOfOtherBorrowings": [
+  "balance_sheet"
+ ],
+ "CurrentMaturitiesOfRetentionPayables": [
+  "balance_sheet"
+ ],
+ "CurrentMaturitiesOfSecuredLoans": [
+  "balance_sheet"
+ ],
+ "CurrentMaturitiesOfStepLoans": [
+  "balance_sheet"
+ ],
+ "CurrentMaturitiesOfSubordinatedBonds": [
+  "balance_sheet"
+ ],
+ "CurrentMaturitiesOfSubordinatedLoans": [
+  "balance_sheet"
+ ],
+ "CurrentMaturitiesOfSukuk": [
+  "balance_sheet"
+ ],
+ "CurrentMaturitiesOfUnsecuredLoans": [
+  "balance_sheet"
+ ],
+ "CurrentPeriodEndDate": [
+  "dei"
+ ],
+ "CurrentPeriodStartDate": [
+  "dei"
+ ],
+ "CurrentPrepaidExpenses": [
+  "balance_sheet"
+ ],
+ "CurrentPrepaidTaxes": [
+  "balance_sheet"
+ ],
+ "CurrentProvisionsAbstract": [
+  "balance_sheet"
+ ],
+ "CurrentProvisionsForAircraftReturnAndMaintenanceFunds": [
+  "balance_sheet"
+ ],
+ "CurrentProvisionsForAssetDismantlingCosts": [
+  "balance_sheet"
+ ],
+ "CurrentProvisionsForInfrastructureDevelopmentPublicAndSocialFacilities": [
+  "balance_sheet"
+ ],
+ "CurrentProvisionsForOverlay": [
+  "balance_sheet"
+ ],
+ "CurrentProvisionsForRestorationAndRehabilitation": [
+  "balance_sheet"
+ ],
+ "CurrentRealEstateAssets": [
+  "balance_sheet"
+ ],
+ "CurrentRestrictedFunds": [
+  "balance_sheet"
+ ],
+ "CurrentTaxAmnestyAssets": [
+  "balance_sheet"
+ ],
+ "CurrentTaxAmnestyLiabilities": [
+  "balance_sheet"
+ ],
+ "CurrentUnearnedRevenue": [
+  "balance_sheet"
+ ],
+ "CurrentYearAuditor": [
+  "dei"
+ ],
+ "DateOfAuditorsOpinionOrResultOfReviewReport": [
+  "dei"
+ ],
+ "DecreaseIncreaseFromCredit": [
+  "cash_flow"
+ ],
+ "DecreaseIncreaseFromOperationAssetsAbstract": [
+  "cash_flow"
+ ],
+ "DecreaseIncreaseFromOtherAssets": [
+  "cash_flow"
+ ],
+ "DecreaseIncreaseFromSecurities": [
+  "cash_flow"
+ ],
+ "DeferredChargesAbstract": [
+  "balance_sheet"
+ ],
+ "DeferredChargesOnCostOnForest": [
+  "balance_sheet"
+ ],
+ "DeferredChargesOnEnvironmentalAndReclamationExpenditures": [
+  "balance_sheet"
+ ],
+ "DeferredChargesOnExplorationAndDevelopmentExpenditures": [
+  "balance_sheet"
+ ],
+ "DeferredChargesOnLandrights": [
+  "balance_sheet"
+ ],
+ "DeferredTaxAssets": [
+  "balance_sheet"
+ ],
+ "DeferredTaxLiabilities": [
+  "balance_sheet"
+ ],
+ "DescriptionOfPresentationCurrency": [
+  "dei"
+ ],
+ "DifferenceDueToChangesEquityInSubsidiaryAssociatesMember": [
+  "equity_changes"
+ ],
+ "DifferenceDueToChangesOfEquityInSubsidiaryAssociates": [
+  "balance_sheet"
+ ],
+ "DifferenceInValueOfEquityTransactionsWithNonControllingInterestsMember": [
+  "equity_changes"
+ ],
+ "DilutedEarningsLossPerShareAbstract": [
+  "income_statement"
+ ],
+ "DilutedEarningsLossPerShareFromContinuingOperations": [
+  "income_statement"
+ ],
+ "DilutedEarningsLossPerShareFromDiscontinuedOperations": [
+  "income_statement"
+ ],
+ "DistributionsOfCashDividends": [
+  "equity_changes"
+ ],
+ "DistributionsOfStockDividends": [
+  "equity_changes"
+ ],
+ "DividendsAndInterestReceivables": [
+  "balance_sheet"
+ ],
+ "DividendsIncome": [
+  "income_statement"
+ ],
+ "DividendsPaidFromFinancingActivities": [
+  "cash_flow"
+ ],
+ "DividendsPaidFromOperatingActivities": [
+  "cash_flow"
+ ],
+ "DividendsPayable": [
+  "balance_sheet"
+ ],
+ "DividendsReceivedFromInvestingActivities": [
+  "cash_flow"
+ ],
+ "DividendsReceivedFromOperatingActivities": [
+  "cash_flow"
+ ],
+ "DueToCustomersAbstract": [
+  "balance_sheet"
+ ],
+ "DueToCustomersRelatedParties": [
+  "balance_sheet"
+ ],
+ "DueToCustomersThirdParties": [
+  "balance_sheet"
+ ],
+ "EarningsLossPerShareAbstract": [
+  "income_statement"
+ ],
+ "EffectOfExchangeRateChangesOnCashAndCashEquivalents": [
+  "cash_flow"
+ ],
+ "EliminationOfDeficitInConnectionWithQuasiReorganisation": [
+  "equity_changes"
+ ],
+ "EntityCode": [
+  "dei"
+ ],
+ "EntityIdentificationNumber": [
+  "dei"
+ ],
+ "EntityMainIndustry": [
+  "dei"
+ ],
+ "EntityName": [
+  "dei"
+ ],
+ "Equity": [
+  "balance_sheet"
+ ],
+ "EquityAbstract": [
+  "balance_sheet"
+ ],
+ "EquityAttributableToEquityOwnersOfParentEntity": [
+  "balance_sheet"
+ ],
+ "EquityAttributableToEquityOwnersOfParentEntityAbstract": [
+  "balance_sheet"
+ ],
+ "EquityAttributableToParentEntityMember": [
+  "equity_changes"
+ ],
+ "EquityMember": [
+  "equity_changes"
+ ],
+ "EquityPositionAbstract": [
+  "equity_changes"
+ ],
+ "EquityPositionBeginningOfThePeriod": [
+  "equity_changes"
+ ],
+ "EquityPositionEndOfThePeriod": [
+  "equity_changes"
+ ],
+ "ExcisePayable": [
+  "balance_sheet"
+ ],
+ "ExerciseOfConvertibleInstruments": [
+  "equity_changes"
+ ],
+ "ExerciseOfWarrants": [
+  "equity_changes"
+ ],
+ "ExplanationOfChangeInNameFromTheEndOfThePrecedingReportingPeriod": [
+  "dei"
+ ],
+ "ExplorationAndEvaluationAssets": [
+  "balance_sheet"
+ ],
+ "FactoringPayables": [
+  "balance_sheet"
+ ],
+ "FinalTaxExpenses": [
+  "income_statement"
+ ],
+ "FinanceIncome": [
+  "income_statement"
+ ],
+ "ForeclosedAssets": [
+  "balance_sheet"
+ ],
+ "GainsLossesOnCashFlowHedgesBeforeTax": [
+  "income_statement"
+ ],
+ "GainsLossesOnChangesInFairValueOfMarketableSecurities": [
+  "income_statement"
+ ],
+ "GainsLossesOnChangesInForeignExchangeRates": [
+  "income_statement"
+ ],
+ "GainsLossesOnDerivativeFinancialInstruments": [
+  "income_statement"
+ ],
+ "GainsLossesOnExchangeDifferencesOnTranslationBeforeTax": [
+  "income_statement"
+ ],
+ "GainsLossesOnHedgesOfNetInvestmentsInForeignOperationsBeforeTax": [
+  "income_statement"
+ ],
+ "GeneralAndAdministrativeExpenses": [
+  "income_statement"
+ ],
+ "GeneralInformationAbstract": [
+  "dei"
+ ],
+ "Goodwill": [
+  "balance_sheet"
+ ],
+ "GrossProfit": [
+  "income_statement"
+ ],
+ "IjarahAssets": [
+  "balance_sheet"
+ ],
+ "ImpactOnTaxAmnestyAssets": [
+  "equity_changes"
+ ],
+ "IncomeTaxesRefundedPaidFromFinancingActivities": [
+  "cash_flow"
+ ],
+ "IncomeTaxesRefundedPaidFromInvestingActivities": [
+  "cash_flow"
+ ],
+ "IncomeTaxesRefundedPaidFromOperatingActivities": [
+  "cash_flow"
+ ],
+ "IncreaseDecreaseFromDepositsAndDepositsFromOtherBanks": [
+  "cash_flow"
+ ],
+ "IncreaseDecreaseFromLiabilitiesAbstract": [
+  "cash_flow"
+ ],
+ "IncreaseDecreaseFromOtherLiabilities": [
+  "cash_flow"
+ ],
+ "IncreaseDecreaseInEquityThroughShareBasedPaymentTransactions": [
+  "equity_changes"
+ ],
+ "IncreaseDecreaseInEquityThroughTransactionsWithOwnersEquity": [
+  "equity_changes"
+ ],
+ "IncreaseDecreaseInEquityThroughTreasuryStockTransactions": [
+  "equity_changes"
+ ],
+ "IndustrialTimberPlantationsAbstract": [
+  "balance_sheet"
+ ],
+ "IndustrialTimberPlantationsImmature": [
+  "balance_sheet"
+ ],
+ "IndustrialTimberPlantationsMature": [
+  "balance_sheet"
+ ],
+ "Industry": [
+  "dei"
+ ],
+ "InitialAdoptionOfNewAndRevisedAccountingStandards": [
+  "equity_changes"
+ ],
+ "InsuranceContractLiabilities": [
+  "balance_sheet"
+ ],
+ "IntangibleAssetsOtherThanGoodwill": [
+  "balance_sheet"
+ ],
+ "InterestAndFinanceCosts": [
+  "income_statement"
+ ],
+ "InterestIncome": [
+  "income_statement"
+ ],
+ "InterestInvestmentIncomeFeesAndCommissionsReceived": [
+  "cash_flow"
+ ],
+ "InterestsPaidFromFinancingActivities": [
+  "cash_flow"
+ ],
+ "InterestsPaidFromInvestingActivities": [
+  "cash_flow"
+ ],
+ "InterestsPaidFromOperatingActivities": [
+  "cash_flow"
+ ],
+ "InterestsReceivedFromFinancingActivities": [
+  "cash_flow"
+ ],
+ "InterestsReceivedFromInvestingActivities": [
+  "cash_flow"
+ ],
+ "InterestsReceivedFromOperatingActivities": [
+  "cash_flow"
+ ],
+ "InvestmentIncome": [
+  "income_statement"
+ ],
+ "InvestmentProperties": [
+  "balance_sheet"
+ ],
+ "InvestmentsAccountedForUsingEquityMethod": [
+  "balance_sheet"
+ ],
+ "InvestmentsInAssociates": [
+  "balance_sheet"
+ ],
+ "InvestmentsInJointVentures": [
+  "balance_sheet"
+ ],
+ "InvestmentsInJointVenturesAndAssociatesAbstract": [
+  "balance_sheet"
+ ],
+ "IssuanceOfCommonStocks": [
+  "equity_changes"
+ ],
+ "IssuanceOfConvertibleInstruments": [
+  "equity_changes"
+ ],
+ "IssuanceOfPreferredStocks": [
+  "equity_changes"
+ ],
+ "LevelOfRoundingUsedInFinancialStatements": [
+  "dei"
+ ],
+ "Liabilities": [
+  "balance_sheet"
+ ],
+ "LiabilitiesAbstract": [
+  "balance_sheet"
+ ],
+ "LiabilitiesAndEquity": [
+  "balance_sheet"
+ ],
+ "LiabilitiesAndEquityAbstract": [
+  "balance_sheet"
+ ],
+ "LiabilitiesDirectlyAssociatedWithNonCurrentAssetsOrDisposalGroupsClassifiedAsHeldForSaleOrAsHeldForDistributionToOwners": [
+  "balance_sheet"
+ ],
+ "LiabilitiesToPolicyholders": [
+  "balance_sheet"
+ ],
+ "LivestockProduction": [
+  "balance_sheet"
+ ],
+ "LongTermBankLoans": [
+  "balance_sheet"
+ ],
+ "LongTermBondsPayable": [
+  "balance_sheet"
+ ],
+ "LongTermConsumerFinancingPayables": [
+  "balance_sheet"
+ ],
+ "LongTermDerivativeFinancialLiabilities": [
+  "balance_sheet"
+ ],
+ "LongTermElectricityPurchasePayables": [
+  "balance_sheet"
+ ],
+ "LongTermFinanceLeaseLiabilities": [
+  "balance_sheet"
+ ],
+ "LongTermJointOperationsLiabilities": [
+  "balance_sheet"
+ ],
+ "LongTermLandAcquisitionLiabilities": [
+  "balance_sheet"
+ ],
+ "LongTermLiabilitiesNetOfCurrentMaturitiesAbstract": [
+  "balance_sheet"
+ ],
+ "LongTermLoansFromGovernmentOfTheRepublicOfIndonesia": [
+  "balance_sheet"
+ ],
+ "LongTermMediumTermNotes": [
+  "balance_sheet"
+ ],
+ "LongTermNon-BankFinancialInstitutionsLoan": [
+  "balance_sheet"
+ ],
+ "LongTermNotesPayable": [
+  "balance_sheet"
+ ],
+ "LongTermOtherBorrowings": [
+  "balance_sheet"
+ ],
+ "LongTermPostEmploymentBenefitObligations": [
+  "balance_sheet"
+ ],
+ "LongTermRetentionPayables": [
+  "balance_sheet"
+ ],
+ "LongTermSecuredLoans": [
+  "balance_sheet"
+ ],
+ "LongTermStepLoans": [
+  "balance_sheet"
+ ],
+ "LongTermSubordinatedBonds": [
+  "balance_sheet"
+ ],
+ "LongTermSubordinatedLoans": [
+  "balance_sheet"
+ ],
+ "LongTermSukuk": [
+  "balance_sheet"
+ ],
+ "LongTermUnsecuredLoans": [
+  "balance_sheet"
+ ],
+ "MarginReceivables": [
+  "balance_sheet"
+ ],
+ "MattersDisclosedInEmphasisOfMAtterOrOtherMatterParagraphIfAny": [
+  "dei"
+ ],
+ "MiningProperties": [
+  "balance_sheet"
+ ],
+ "NameOfCurrentYearAuditSigningPartner": [
+  "dei"
+ ],
+ "NameofPriorYearAuditSigningPartner": [
+  "dei"
+ ],
+ "NetCashFlowsReceivedFromUsedInFinancingActivities": [
+  "cash_flow"
+ ],
+ "NetCashFlowsReceivedFromUsedInInvestingActivities": [
+  "cash_flow"
+ ],
+ "NetCashFlowsReceivedFromUsedInOperatingActivities": [
+  "cash_flow"
+ ],
+ "NetCashFlowsReceivedFromUsedInOperatingActivitiesBeforeChangesInAssetsAndLiabilities": [
+  "cash_flow"
+ ],
+ "NetIncreaseDecreaseInCashAndCashEquivalents": [
+  "cash_flow"
+ ],
+ "Non-CurrentBiologicalAssets": [
+  "balance_sheet"
+ ],
+ "Non-CurrentContractLiabilities": [
+  "balance_sheet"
+ ],
+ "NonControllingInterests": [
+  "balance_sheet"
+ ],
+ "NonControllingInterestsMember": [
+  "equity_changes"
+ ],
+ "NonCurrentAdvancesAbstract": [
+  "balance_sheet"
+ ],
+ "NonCurrentAdvancesFromCustomersAbstract": [
+  "balance_sheet"
+ ],
+ "NonCurrentAdvancesFromCustomersRelatedParties": [
+  "balance_sheet"
+ ],
+ "NonCurrentAdvancesFromCustomersThirdParties": [
+  "balance_sheet"
+ ],
+ "NonCurrentAdvancesOnInvestments": [
+  "balance_sheet"
+ ],
+ "NonCurrentAdvancesOnPurchaseOfPropertyPlantAndEquipment": [
+  "balance_sheet"
+ ],
+ "NonCurrentAssets": [
+  "balance_sheet"
+ ],
+ "NonCurrentAssetsAbstract": [
+  "balance_sheet"
+ ],
+ "NonCurrentAssetsOrDisposalGroupsClassifiedAsHeldForDistributionToOwners": [
+  "balance_sheet"
+ ],
+ "NonCurrentAssetsOrDisposalGroupsClassifiedAsHeldForSale": [
+  "balance_sheet"
+ ],
+ "NonCurrentClaimsForTaxRefund": [
+  "balance_sheet"
+ ],
+ "NonCurrentCustomerReceivablesAbstract": [
+  "balance_sheet"
+ ],
+ "NonCurrentCustomerReceivablesRelatedParties": [
+  "balance_sheet"
+ ],
+ "NonCurrentCustomerReceivablesThirdParties": [
+  "balance_sheet"
+ ],
+ "NonCurrentDeferredMobilisationCosts": [
+  "balance_sheet"
+ ],
+ "NonCurrentDeferredRevenue": [
+  "balance_sheet"
+ ],
+ "NonCurrentDeferredStrippingCosts": [
+  "balance_sheet"
+ ],
+ "NonCurrentDeposits": [
+  "balance_sheet"
+ ],
+ "NonCurrentDerivativeFinancialAssets": [
+  "balance_sheet"
+ ],
+ "NonCurrentDueToRelatedParties": [
+  "balance_sheet"
+ ],
+ "NonCurrentDueToStockholders": [
+  "balance_sheet"
+ ],
+ "NonCurrentFinanceLeaseReceivables": [
+  "balance_sheet"
+ ],
+ "NonCurrentFinancialAssetsAbstract": [
+  "balance_sheet"
+ ],
+ "NonCurrentFinancialAssetsAmortizedCost": [
+  "balance_sheet"
+ ],
+ "NonCurrentFinancialAssetsAtFairValueThroughProfitOrLoss": [
+  "balance_sheet"
+ ],
+ "NonCurrentFinancialAssetsFairValueThroughOtherComprehensiveIncome": [
+  "balance_sheet"
+ ],
+ "NonCurrentGuarantees": [
+  "balance_sheet"
+ ],
+ "NonCurrentInventories": [
+  "balance_sheet"
+ ],
+ "NonCurrentInventoriesAbstract": [
+  "balance_sheet"
+ ],
+ "NonCurrentLiabilities": [
+  "balance_sheet"
+ ],
+ "NonCurrentLiabilitiesAbstract": [
+  "balance_sheet"
+ ],
+ "NonCurrentLivestockInventories": [
+  "balance_sheet"
+ ],
+ "NonCurrentPrepaidExpenses": [
+  "balance_sheet"
+ ],
+ "NonCurrentPrepaidTaxes": [
+  "balance_sheet"
+ ],
+ "NonCurrentProvisionsAbstract": [
+  "balance_sheet"
+ ],
+ "NonCurrentProvisionsForAircraftReturnAndMaintenanceFunds": [
+  "balance_sheet"
+ ],
+ "NonCurrentProvisionsForAssetDismantlingCosts": [
+  "balance_sheet"
+ ],
+ "NonCurrentProvisionsForInfrastructureDevelopmentPublicAndSocialFacilities": [
+  "balance_sheet"
+ ],
+ "NonCurrentProvisionsForOverlay": [
+  "balance_sheet"
+ ],
+ "NonCurrentProvisionsForRestorationAndRehabilitation": [
+  "balance_sheet"
+ ],
+ "NonCurrentRealEstateAssets": [
+  "balance_sheet"
+ ],
+ "NonCurrentRestrictedFunds": [
+  "balance_sheet"
+ ],
+ "NonCurrentTaxAmnestyAssets": [
+  "balance_sheet"
+ ],
+ "NonCurrentTaxAmnestyLiabilities": [
+  "balance_sheet"
+ ],
+ "NonCurrentUnearnedRevenue": [
+  "balance_sheet"
+ ],
+ "NotesReceivable": [
+  "balance_sheet"
+ ],
+ "NumberOfYearsServedAsAuditSigningPartner": [
+  "dei"
+ ],
+ "OilAndGasAssets": [
+  "balance_sheet"
+ ],
+ "OtherAdjustments": [
+  "equity_changes"
+ ],
+ "OtherAdjustmentsToOtherComprehensiveIncomeThatMayBeReclassifiedToProfitOrLossBeforeTax": [
+  "income_statement"
+ ],
+ "OtherAdjustmentsToOtherComprehensiveIncomeThatWillNotBeReclassifiedToProfitOrLossBeforeTax": [
+  "income_statement"
+ ],
+ "OtherCashInflowsOutflowsFromFinancingActivities": [
+  "cash_flow"
+ ],
+ "OtherCashInflowsOutflowsFromInvestingActivities": [
+  "cash_flow"
+ ],
+ "OtherCashInflowsOutflowsFromOperatingActivities": [
+  "cash_flow"
+ ],
+ "OtherCashPaymentsForOperatingActivities": [
+  "cash_flow"
+ ],
+ "OtherCashReceiptsFromOperatingActivities": [
+  "cash_flow"
+ ],
+ "OtherComponentsOfEquity": [
+  "balance_sheet"
+ ],
+ "OtherComponentsOfEquityMember": [
+  "equity_changes"
+ ],
+ "OtherComponentsOfEquityTransactionsMember": [
+  "equity_changes"
+ ],
+ "OtherComprehensiveIncome": [
+  "equity_changes"
+ ],
+ "OtherComprehensiveIncomeAfterTax": [
+  "income_statement"
+ ],
+ "OtherComprehensiveIncomeBeforeTax": [
+  "income_statement"
+ ],
+ "OtherComprehensiveIncomeBeforeTaxAbstract": [
+  "income_statement"
+ ],
+ "OtherComprehensiveIncomeForGainsLossesOnRevaluationOfPropertyPlantAndEquipmentBeforeTax": [
+  "income_statement"
+ ],
+ "OtherComprehensiveIncomeForRemeasurementOfDefinedBenefitObligationBeforeTax": [
+  "income_statement"
+ ],
+ "OtherComprehensiveIncomeThatMayBeReclassifiedToProfitOrLossBeforeTax": [
+  "income_statement"
+ ],
+ "OtherComprehensiveIncomeThatMayBeReclassifiedToProfitOrLossBeforeTaxAbstract": [
+  "income_statement"
+ ],
+ "OtherComprehensiveIncomeThatWillNotBeReclassifiedToProfitOrLossBeforeTax": [
+  "income_statement"
+ ],
+ "OtherComprehensiveIncomeThatWillNotBeReclassifiedToProfitOrLossBeforeTaxAbstract": [
+  "income_statement"
+ ],
+ "OtherCurrentAdvances": [
+  "balance_sheet"
+ ],
+ "OtherCurrentFinancialAssets": [
+  "balance_sheet"
+ ],
+ "OtherCurrentFinancialLiabilities": [
+  "balance_sheet"
+ ],
+ "OtherCurrentNonFinancialAssets": [
+  "balance_sheet"
+ ],
+ "OtherCurrentNonFinancialLiabilities": [
+  "balance_sheet"
+ ],
+ "OtherCurrentProvisions": [
+  "balance_sheet"
+ ],
+ "OtherDeferredCharges": [
+  "balance_sheet"
+ ],
+ "OtherEquityInterestsMember": [
+  "equity_changes"
+ ],
+ "OtherEquityTransactions": [
+  "equity_changes"
+ ],
+ "OtherExpenses": [
+  "income_statement"
+ ],
+ "OtherGainsLosses": [
+  "income_statement"
+ ],
+ "OtherIncome": [
+  "income_statement"
+ ],
+ "OtherIncreaseDecreaseInCashAndCashEquivalents": [
+  "cash_flow"
+ ],
+ "OtherNonCurrentAdvances": [
+  "balance_sheet"
+ ],
+ "OtherNonCurrentFinancialAssets": [
+  "balance_sheet"
+ ],
+ "OtherNonCurrentFinancialLiabilities": [
+  "balance_sheet"
+ ],
+ "OtherNonCurrentNonFinancialAssets": [
+  "balance_sheet"
+ ],
+ "OtherNonCurrentNonFinancialLiabilities": [
+  "balance_sheet"
+ ],
+ "OtherNonCurrentProvisions": [
+  "balance_sheet"
+ ],
+ "OtherNonCurrentReceivablesAbstract": [
+  "balance_sheet"
+ ],
+ "OtherNonCurrentReceivablesRelatedParties": [
+  "balance_sheet"
+ ],
+ "OtherNonCurrentReceivablesThirdParties": [
+  "balance_sheet"
+ ],
+ "OtherPayablesAbstract": [
+  "balance_sheet"
+ ],
+ "OtherPayablesRelatedParties": [
+  "balance_sheet"
+ ],
+ "OtherPayablesThirdParties": [
+  "balance_sheet"
+ ],
+ "OtherReceivablesAbstract": [
+  "balance_sheet"
+ ],
+ "OtherReceivablesRelatedParties": [
+  "balance_sheet"
+ ],
+ "OtherReceivablesThirdParties": [
+  "balance_sheet"
+ ],
+ "OtherReserves": [
+  "balance_sheet"
+ ],
+ "OtherReservesMember": [
+  "equity_changes"
+ ],
+ "OtherTransactionsWithNonControllingInterestsMember": [
+  "equity_changes"
+ ],
+ "PayablesToClearingAndSettlementGuaranteeInstitution": [
+  "balance_sheet"
+ ],
+ "PayablesToCustomersAbstract": [
+  "balance_sheet"
+ ],
+ "PayablesToCustomersRelatedParties": [
+  "balance_sheet"
+ ],
+ "PayablesToCustomersThirdParties": [
+  "balance_sheet"
+ ],
+ "PaymentsForAcquisitionOfAdditionalInterestsInSubsidiaries": [
+  "cash_flow"
+ ],
+ "PaymentsForAcquisitionOfExplorationAndEvaluationAssets": [
+  "cash_flow"
+ ],
+ "PaymentsForAcquisitionOfIndustrialTimberPlantations": [
+  "cash_flow"
+ ],
+ "PaymentsForAcquisitionOfIntangibleAssets": [
+  "cash_flow"
+ ],
+ "PaymentsForAcquisitionOfInterestsInAssociates": [
+  "cash_flow"
+ ],
+ "PaymentsForAcquisitionOfInterestsInJointVentures": [
+  "cash_flow"
+ ],
+ "PaymentsForAcquisitionOfInvestmentProperties": [
+  "cash_flow"
+ ],
+ "PaymentsForAcquisitionOfLandForDevelopment": [
+  "cash_flow"
+ ],
+ "PaymentsForAcquisitionOfLivestockProduction": [
+  "cash_flow"
+ ],
+ "PaymentsForAcquisitionOfMiningProperties": [
+  "cash_flow"
+ ],
+ "PaymentsForAcquisitionOfNoncontrollingInterestsInSubsidiaries": [
+  "cash_flow"
+ ],
+ "PaymentsForAcquisitionOfOilAndGasAssets": [
+  "cash_flow"
+ ],
+ "PaymentsForAcquisitionOfOtherNonFinancialAssets": [
+  "cash_flow"
+ ],
+ "PaymentsForAcquisitionOfPlantationAssets": [
+  "cash_flow"
+ ],
+ "PaymentsForAcquisitionOfPlasmaPlantations": [
+  "cash_flow"
+ ],
+ "PaymentsForAcquisitionOfPropertyPlantAndEquipment": [
+  "cash_flow"
+ ],
+ "PaymentsForAcquisitionOfSubsidiaries": [
+  "cash_flow"
+ ],
+ "PaymentsForAcquisitionOfTollRoadConcessionRights": [
+  "cash_flow"
+ ],
+ "PaymentsForAdvancesForPurchaseOfPropertyPlantAndEquipment": [
+  "cash_flow"
+ ],
+ "PaymentsForAdvancesOnInvestments": [
+  "cash_flow"
+ ],
+ "PaymentsForCorporateIncomeTax": [
+  "cash_flow"
+ ],
+ "PaymentsForDeferredCharges": [
+  "cash_flow"
+ ],
+ "PaymentsForDeferredMobilisationCosts": [
+  "cash_flow"
+ ],
+ "PaymentsForDeferredStrippingCosts": [
+  "cash_flow"
+ ],
+ "PaymentsForExcisePayable": [
+  "cash_flow"
+ ],
+ "PaymentsForFutureContractsForwardContractsOptionContractsAndSwapContracts": [
+  "cash_flow"
+ ],
+ "PaymentsForGeneralAndAdministrativeExpense": [
+  "cash_flow"
+ ],
+ "PaymentsForManagementFees": [
+  "cash_flow"
+ ],
+ "PaymentsForRoyaltiesAndExploitationFees": [
+  "cash_flow"
+ ],
+ "PaymentsForSalariesAndAllowances": [
+  "cash_flow"
+ ],
+ "PaymentsFromContractsHeldForDealingOrTradingPurposes": [
+  "cash_flow"
+ ],
+ "PaymentsOfBankLoans": [
+  "cash_flow"
+ ],
+ "PaymentsOfBondsIssuanceCosts": [
+  "cash_flow"
+ ],
+ "PaymentsOfBondsPayable": [
+  "cash_flow"
+ ],
+ "PaymentsOfConsumerFinancingPayables": [
+  "cash_flow"
+ ],
+ "PaymentsOfConvertibleBonds": [
+  "cash_flow"
+ ],
+ "PaymentsOfDueToRelatedParties": [
+  "cash_flow"
+ ],
+ "PaymentsOfDueToStockholders": [
+  "cash_flow"
+ ],
+ "PaymentsOfElectricityPurchasePayables": [
+  "cash_flow"
+ ],
+ "PaymentsOfFinanceLeaseLiabilities": [
+  "cash_flow"
+ ],
+ "PaymentsOfInterestAndBonusFeesAndCommissions": [
+  "cash_flow"
+ ],
+ "PaymentsOfJointOperationLiabilities": [
+  "cash_flow"
+ ],
+ "PaymentsOfLoanFromGovernmentOfTheRepublicOfIndonesia": [
+  "cash_flow"
+ ],
+ "PaymentsOfMediumTermNotes": [
+  "cash_flow"
+ ],
+ "PaymentsOfNon-BankFinancialInstitutionLoan": [
+  "cash_flow"
+ ],
+ "PaymentsOfNotesPayable": [
+  "cash_flow"
+ ],
+ "PaymentsOfOtherBorrowings": [
+  "cash_flow"
+ ],
+ "PaymentsOfReceivablesFromRelatedParties": [
+  "cash_flow"
+ ],
+ "PaymentsOfReceivablesFromStockholders": [
+  "cash_flow"
+ ],
+ "PaymentsOfRetentionPayables": [
+  "cash_flow"
+ ],
+ "PaymentsOfSecuredLoans": [
+  "cash_flow"
+ ],
+ "PaymentsOfStepLoans": [
+  "cash_flow"
+ ],
+ "PaymentsOfStockIssuanceCosts": [
+  "cash_flow"
+ ],
+ "PaymentsOfSubordinatedBonds": [
+  "cash_flow"
+ ],
+ "PaymentsOfSubordinatedLoans": [
+  "cash_flow"
+ ],
+ "PaymentsOfSukuk": [
+  "cash_flow"
+ ],
+ "PaymentsOfUnsecuredLoans": [
+  "cash_flow"
+ ],
+ "PaymentsToAcquireFinancialAssets": [
+  "cash_flow"
+ ],
+ "PaymentsToContractors": [
+  "cash_flow"
+ ],
+ "PaymentsToSecuritiesCompany": [
+  "cash_flow"
+ ],
+ "PaymentsToSuppliersForGoodsAndServices": [
+  "cash_flow"
+ ],
+ "PeriodOfFinancialStatementsSubmissions": [
+  "dei"
+ ],
+ "PlacementOfFinancialAssetsAmortizedCostInvestments": [
+  "cash_flow"
+ ],
+ "PlantationAssetsAbstract": [
+  "balance_sheet"
+ ],
+ "PlantationAssetsImmature": [
+  "balance_sheet"
+ ],
+ "PlantationAssetsMature": [
+  "balance_sheet"
+ ],
+ "PlasmaPlantations": [
+  "balance_sheet"
+ ],
+ "PostEmploymentBenefitAssets": [
+  "balance_sheet"
+ ],
+ "PreferredStocks": [
+  "balance_sheet"
+ ],
+ "PreferredStocksMember": [
+  "equity_changes"
+ ],
+ "PremiumAndReinsuranceReceivables": [
+  "balance_sheet"
+ ],
+ "PriorPeriodEndDate": [
+  "dei"
+ ],
+ "PriorPeriodStartDate": [
+  "dei"
+ ],
+ "PriorYearAuditor": [
+  "dei"
+ ],
+ "PriorYearEndDate": [
+  "dei"
+ ],
+ "ProceedFromIncreaseOfNonControllingInterest": [
+  "cash_flow"
+ ],
+ "ProceedsFromBankLoans": [
+  "cash_flow"
+ ],
+ "ProceedsFromBondsPayable": [
+  "cash_flow"
+ ],
+ "ProceedsFromConsumerFinancingPayables": [
+  "cash_flow"
+ ],
+ "ProceedsFromConvertibleBondsIssuance": [
+  "cash_flow"
+ ],
+ "ProceedsFromDisposalOfExplorationAndEvaluationAssets": [
+  "cash_flow"
+ ],
+ "ProceedsFromDisposalOfForeclosedAssets": [
+  "cash_flow"
+ ],
+ "ProceedsFromDisposalOfIndustrialTimberPlantations": [
+  "cash_flow"
+ ],
+ "ProceedsFromDisposalOfIntangibleAssets": [
+  "cash_flow"
+ ],
+ "ProceedsFromDisposalOfInvestmentProperties": [
+  "cash_flow"
+ ],
+ "ProceedsFromDisposalOfLandForDevelopment": [
+  "cash_flow"
+ ],
+ "ProceedsFromDisposalOfLivestockProduction": [
+  "cash_flow"
+ ],
+ "ProceedsFromDisposalOfMiningProperties": [
+  "cash_flow"
+ ],
+ "ProceedsFromDisposalOfNonCurrentAssetsOrDisposalGroupsClassifiedAsHeldForSaleAndDiscontinuedOperations": [
+  "cash_flow"
+ ],
+ "ProceedsFromDisposalOfOilAndGasAssets": [
+  "cash_flow"
+ ],
+ "ProceedsFromDisposalOfOtherNonFinancialAssets": [
+  "cash_flow"
+ ],
+ "ProceedsFromDisposalOfPlantationAssets": [
+  "cash_flow"
+ ],
+ "ProceedsFromDisposalOfPlasmaPlantations": [
+  "cash_flow"
+ ],
+ "ProceedsFromDisposalOfPropertyPlantAndEquipment": [
+  "cash_flow"
+ ],
+ "ProceedsFromDisposalOfSubsidiaries": [
+  "cash_flow"
+ ],
+ "ProceedsFromDisposalOfTollRoadConcessionRights": [
+  "cash_flow"
+ ],
+ "ProceedsFromDueToRelatedParties": [
+  "cash_flow"
+ ],
+ "ProceedsFromDueToStockholders": [
+  "cash_flow"
+ ],
+ "ProceedsFromElectricityPurchasePayables": [
+  "cash_flow"
+ ],
+ "ProceedsFromEmployeeStockOptionsProgram": [
+  "cash_flow"
+ ],
+ "ProceedsFromEquityInvestmentsClassifiedAsAmortizedCostAndFairValueThroughOtherComprehensiveIncome": [
+  "cash_flow"
+ ],
+ "ProceedsFromFinanceLeaseLiabilities": [
+  "cash_flow"
+ ],
+ "ProceedsFromIssuanceOfCommonStocks": [
+  "cash_flow"
+ ],
+ "ProceedsFromIssuanceOfPreferredStocks": [
+  "cash_flow"
+ ],
+ "ProceedsFromIssuingOtherEquityInstruments": [
+  "cash_flow"
+ ],
+ "ProceedsFromJointOperationLiabilities": [
+  "cash_flow"
+ ],
+ "ProceedsFromLoanFromGovernmentOfTheRepublicOfIndonesia": [
+  "cash_flow"
+ ],
+ "ProceedsFromMediumTermNotes": [
+  "cash_flow"
+ ],
+ "ProceedsFromNon-BankFinancialInstitutionLoan": [
+  "cash_flow"
+ ],
+ "ProceedsFromNotesPayable": [
+  "cash_flow"
+ ],
+ "ProceedsFromOtherBorrowings": [
+  "cash_flow"
+ ],
+ "ProceedsFromRetentionPayables": [
+  "cash_flow"
+ ],
+ "ProceedsFromSalesOfInterestsInAssociates": [
+  "cash_flow"
+ ],
+ "ProceedsFromSalesOfInterestsInJointVentures": [
+  "cash_flow"
+ ],
+ "ProceedsFromSalesOfInterestsInSubsidiariesWithoutLossOfControlFromFinancingActivities": [
+  "cash_flow"
+ ],
+ "ProceedsFromSalesOfInterestsInSubsidiariesWithoutLossOfControlFromInvestingActivities": [
+  "cash_flow"
+ ],
+ "ProceedsFromSalesOfInvestmentInSecurities": [
+  "cash_flow"
+ ],
+ "ProceedsFromSalesPurchasesOfTreasuryStocks": [
+  "cash_flow"
+ ],
+ "ProceedsFromSecuredLoans": [
+  "cash_flow"
+ ],
+ "ProceedsFromStepLoans": [
+  "cash_flow"
+ ],
+ "ProceedsFromSubordinatedLoans": [
+  "cash_flow"
+ ],
+ "ProceedsFromSukuk": [
+  "cash_flow"
+ ],
+ "ProceedsFromUnsecuredLoans": [
+  "cash_flow"
+ ],
+ "ProceedsOnSaleOfFinancialAssets": [
+  "cash_flow"
+ ],
+ "ProfitLoss": [
+  "income_statement"
+ ],
+ "ProfitLossAttributableToAbstract": [
+  "income_statement"
+ ],
+ "ProfitLossAttributableToNonControllingInterests": [
+  "income_statement"
+ ],
+ "ProfitLossAttributableToParentEntity": [
+  "income_statement"
+ ],
+ "ProfitLossBeforeIncomeTax": [
+  "income_statement"
+ ],
+ "ProfitLossChangesInEquity": [
+  "equity_changes"
+ ],
+ "ProfitLossFromContinuingOperations": [
+  "income_statement"
+ ],
+ "ProfitLossFromDiscontinuedOperations": [
+  "income_statement"
+ ],
+ "ProformaEquity": [
+  "balance_sheet"
+ ],
+ "ProformaEquityMember": [
+  "equity_changes"
+ ],
+ "ProjectPayables": [
+  "balance_sheet"
+ ],
+ "PropertyPlantAndEquipment": [
+  "balance_sheet"
+ ],
+ "PurchasesOfInvestmentInSecurities": [
+  "cash_flow"
+ ],
+ "RealisedGainsLossesOnTradingOfMarketableSecurities": [
+  "income_statement"
+ ],
+ "ReceiptFromSecuritiesCompany": [
+  "cash_flow"
+ ],
+ "ReceiptsFromContractsHeldForDealingOrTradingPurposes": [
+  "cash_flow"
+ ],
+ "ReceiptsFromCustomers": [
+  "cash_flow"
+ ],
+ "ReceiptsFromFutureContractsForwardContractsOptionContractsAndSwapContracts": [
+  "cash_flow"
+ ],
+ "ReceiptsFromInvestments": [
+  "cash_flow"
+ ],
+ "ReceiptsFromPaymentsForAircraftMaintenanceFunds": [
+  "cash_flow"
+ ],
+ "ReceiptsFromReceivablesFromRelatedParties": [
+  "cash_flow"
+ ],
+ "ReceiptsFromReceivablesFromStockholders": [
+  "cash_flow"
+ ],
+ "ReceiptsFromRoyaltiesFeesCommissionsAndOtherRevenues": [
+  "cash_flow"
+ ],
+ "ReceiptsOfSubsidy": [
+  "cash_flow"
+ ],
+ "ReceivablesFromClearingAndSettlementGuaranteeInstitution": [
+  "balance_sheet"
+ ],
+ "ReceivablesFromRelatedParties": [
+  "balance_sheet"
+ ],
+ "ReceivablesFromStockholders": [
+  "balance_sheet"
+ ],
+ "ReceivablesOnSubsidy": [
+  "balance_sheet"
+ ],
+ "ReclassificationAdjustmentsOnCashFlowHedgesBeforeTax": [
+  "income_statement"
+ ],
+ "ReclassificationAdjustmentsOnExchangeDifferencesOnTranslationBeforeTax": [
+  "income_statement"
+ ],
+ "ReclassificationAdjustmentsOnFairValueThroughOtherComprehensiveIncomeFinancialAssetsBeforeTax": [
+  "income_statement"
+ ],
+ "ReclassificationAdjustmentsOnHedgesOfNetInvestmentsInForeignOperationsBeforeTax": [
+  "income_statement"
+ ],
+ "ReinsuranceAssets": [
+  "balance_sheet"
+ ],
+ "ReinsurancePayables": [
+  "balance_sheet"
+ ],
+ "RepaymentPlacementOfRefundableDeposits": [
+  "cash_flow"
+ ],
+ "ReserveForChangesInFairValueOfFairValueThroughOtherComprehensiveIncomeFinancialAssets": [
+  "balance_sheet"
+ ],
+ "ReserveForChangesInFairValueOfFairValueThroughOtherComprehensiveIncomeFinancialAssetsMember": [
+  "equity_changes"
+ ],
+ "ReserveOfCashFlowHedges": [
+  "balance_sheet"
+ ],
+ "ReserveOfCashFlowHedgesMember": [
+  "equity_changes"
+ ],
+ "ReserveOfExchangeDifferencesOnTranslation": [
+  "balance_sheet"
+ ],
+ "ReserveOfExchangeDifferencesOnTranslationMember": [
+  "equity_changes"
+ ],
+ "ReserveOfGainsLossesFromInvestmentsInEquityInstruments": [
+  "balance_sheet"
+ ],
+ "ReserveOfGainsLossesFromInvestmentsInEquityInstrumentsMember": [
+  "equity_changes"
+ ],
+ "ReserveOfRemeasurementsOfDefinedBenefitPlans": [
+  "balance_sheet"
+ ],
+ "ReserveOfRemeasurementsOfDefinedBenefitPlansMember": [
+  "equity_changes"
+ ],
+ "ReserveOfShareBasedPayments": [
+  "balance_sheet"
+ ],
+ "ReserveOfShareBasedPaymentsMember": [
+  "equity_changes"
+ ],
+ "ResultOfReviewEngagement": [
+  "dei"
+ ],
+ "RetainedEarningsDeficitAbstract": [
+  "balance_sheet"
+ ],
+ "RetainedEarningsMember": [
+  "equity_changes"
+ ],
+ "RetentionReceivablesAbstract": [
+  "balance_sheet"
+ ],
+ "RetentionReceivablesRelatedParties": [
+  "balance_sheet"
+ ],
+ "RetentionReceivablesThirdParties": [
+  "balance_sheet"
+ ],
+ "RetrospectiveAdjustmentOfPSAKImplementation": [
+  "equity_changes"
+ ],
+ "RevaluationReserves": [
+  "balance_sheet"
+ ],
+ "RevaluationReservesMember": [
+  "equity_changes"
+ ],
+ "RightOfUseAssets": [
+  "balance_sheet"
+ ],
+ "SalesAndRevenue": [
+  "income_statement"
+ ],
+ "Sector": [
+  "dei"
+ ],
+ "SelectedAccountingStandards": [
+  "dei"
+ ],
+ "SellingExpenses": [
+  "income_statement"
+ ],
+ "SettlementPlacementOfDerivativeTransactions": [
+  "cash_flow"
+ ],
+ "ShareBasedPaymentLiabilities": [
+  "balance_sheet"
+ ],
+ "ShareOfOtherComprehensiveIncomeOfAssociatesAccountedForUsingEquityMethodBeforeTax": [
+  "income_statement"
+ ],
+ "ShareOfOtherComprehensiveIncomeOfJointVenturesAccountedForUsingEquityMethodBeforeTax": [
+  "income_statement"
+ ],
+ "ShareOfProfitLossOfAssociatesAccountedForUsingEquityMethod": [
+  "income_statement"
+ ],
+ "ShareOfProfitLossOfJointVenturesAccountedForUsingEquityMethod": [
+  "income_statement"
+ ],
+ "ShortTermBankLoans": [
+  "balance_sheet"
+ ],
+ "ShortTermDerivativeFinancialLiabilities": [
+  "balance_sheet"
+ ],
+ "ShortTermInvestments": [
+  "balance_sheet"
+ ],
+ "ShortTermPostEmploymentBenefitObligations": [
+  "balance_sheet"
+ ],
+ "StatementOfCashFlowsAbstract": [
+  "cash_flow"
+ ],
+ "StatementOfChangesInEquityAbstract": [
+  "equity_changes"
+ ],
+ "StatementOfChangesInEquityLineItems": [
+  "equity_changes"
+ ],
+ "StatementOfChangesInEquityTable": [
+  "equity_changes"
+ ],
+ "StatementOfFinancialPositionAbstract": [
+  "balance_sheet"
+ ],
+ "StatementOfProfitOrLossAndOtherComprehensiveIncomeAbstract": [
+  "income_statement"
+ ],
+ "StockIssuanceCosts": [
+  "equity_changes"
+ ],
+ "StockOptions": [
+  "balance_sheet"
+ ],
+ "StockOptionsExercised": [
+  "equity_changes"
+ ],
+ "StockOptionsMember": [
+  "equity_changes"
+ ],
+ "StockSubscriptionFromNonControllingInterests": [
+  "equity_changes"
+ ],
+ "Subindustry": [
+  "dei"
+ ],
+ "SubordinatedBondsIssued": [
+  "cash_flow"
+ ],
+ "Subsector": [
+  "dei"
+ ],
+ "TaxBenefitExpenses": [
+  "income_statement"
+ ],
+ "TaxOnOtherComprehensiveIncome": [
+  "income_statement"
+ ],
+ "TaxesPayable": [
+  "balance_sheet"
+ ],
+ "TollRoadConcessionRights": [
+  "balance_sheet"
+ ],
+ "TradePayablesAbstract": [
+  "balance_sheet"
+ ],
+ "TradePayablesRelatedParties": [
+  "balance_sheet"
+ ],
+ "TradePayablesThirdParties": [
+  "balance_sheet"
+ ],
+ "TradeReceivablesAbstract": [
+  "balance_sheet"
+ ],
+ "TradeReceivablesRelatedParties": [
+  "balance_sheet"
+ ],
+ "TradeReceivablesThirdParties": [
+  "balance_sheet"
+ ],
+ "TranslationAdjustment": [
+  "equity_changes"
+ ],
+ "TranslationAdjustmentMember": [
+  "equity_changes"
+ ],
+ "TreasuryStocks": [
+  "balance_sheet"
+ ],
+ "TreasuryStocksMember": [
+  "equity_changes"
+ ],
+ "TrustReceiptsPayables": [
+  "balance_sheet"
+ ],
+ "TypeOfAuditorsOpinion": [
+  "dei"
+ ],
+ "TypeOfBoardOnWhichTheEntityIsListed": [
+  "dei"
+ ],
+ "TypeOfEntity": [
+  "dei"
+ ],
+ "TypeOfListedSecurities": [
+  "dei"
+ ],
+ "TypeOfReportOnFinancialStatements": [
+  "dei"
+ ],
+ "UnappropriatedRetainedEarnings": [
+  "balance_sheet"
+ ],
+ "UnappropriatedRetainedEarningsMember": [
+  "equity_changes"
+ ],
+ "UnbilledReceivablesAbstract": [
+  "balance_sheet"
+ ],
+ "UnbilledReceivablesRelatedParties": [
+  "balance_sheet"
+ ],
+ "UnbilledReceivablesThirdParties": [
+  "balance_sheet"
+ ],
+ "UndevelopedLand": [
+  "balance_sheet"
+ ],
+ "UnrealisedGainsLossesOnChangesInFairValueThroughOtherComprehensiveIncomeFinancialAssetsBeforeTax": [
+  "income_statement"
+ ],
+ "VoluntaryChangesInAccountingPolicies": [
+  "equity_changes"
+ ],
+ "WhetherInComplianceWithBAPEPAMLKVIIIATwoRulesConcerningIndependenceOfAccountantProvidingAuditServicesInCapitalMarket": [
+  "dei"
+ ],
+ "WhetherInComplianceWithBAPEPAMLKVIIIG11RulesConcerningResponsibilitiesOfBoardOfDirectorsOnFinancialStatements": [
+  "dei"
+ ],
+ "WhetherTheFinancialStatementsAreOfAnIndividualEntityOrAGroupOfEntities": [
+  "dei"
+ ],
+ "WithdrawalOfFinancialAssetsAmortizedCostInvestments": [
+  "cash_flow"
+ ],
+ "WithdrawalPlacementOfBondsAndOrSukuk": [
+  "cash_flow"
+ ],
+ "WithdrawalPlacementOfFinancialAssetsAtFairValueThroughProfitOrLoss": [
+  "cash_flow"
+ ],
+ "WithdrawalPlacementOfFinancialAssetsFairValueThroughOtherComprehensiveIncome": [
+  "cash_flow"
+ ],
+ "WithdrawalPlacementOfRestrictedFundsFromFinancingActivities": [
+  "cash_flow"
+ ],
+ "WithdrawalPlacementOfRestrictedFundsFromInvestingActivities": [
+  "cash_flow"
+ ],
+ "WithdrawalPlacementOfShortTermInvestments": [
+  "cash_flow"
+ ]
+}

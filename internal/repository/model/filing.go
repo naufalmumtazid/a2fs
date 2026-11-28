@@ -2,19 +2,15 @@ package model
 
 import "time"
 
+// Filing represents one entity filing for a fiscal period/report type.
 type Filing struct {
-	ID           uint64    `gorm:"column:id;primaryKey;autoIncrement"`
-	EmitenCode   string    `gorm:"column:emiten_code;type:text;not null;uniqueIndex:uq_filing_emiten_year_quarter,priority:1"`
-	FiscalYear   int       `gorm:"column:fiscal_year;not null;uniqueIndex:uq_filing_emiten_year_quarter,priority:2"`
-	Quarter      string    `gorm:"column:quarter;type:text;not null;check:quarter IN ('Q1','Q2','Q3','FY');uniqueIndex:uq_filing_emiten_year_quarter,priority:3"`
-	PeriodEnd    time.Time `gorm:"column:period_end;type:date;not null"`
-	Template     string    `gorm:"column:template;type:text;not null;default:unknown"`
-	Roles        []string  `gorm:"column:roles;type:text[]"`
-	SourceURL    *string   `gorm:"column:source_url;type:text"`
-	SourceSHA256 *string   `gorm:"column:source_sha256;type:text"`
-	LoadedAt     time.Time `gorm:"column:loaded_at;type:timestamptz;not null;default:CURRENT_TIMESTAMP"`
+	ID         int64     `gorm:"primaryKey;autoIncrement" json:"id"`
+	EntityID   int32     `gorm:"not null;uniqueIndex:idx_filing_identity,priority:1" json:"entityId"`
+	FiscalYear int16     `gorm:"not null;uniqueIndex:idx_filing_identity,priority:2" json:"fiscalYear"`
+	ReportType string    `gorm:"size:5;not null;check:report_type IN ('Q1','H1','9M','FY');uniqueIndex:idx_filing_identity,priority:3" json:"reportType"`
+	PeriodEnd  time.Time `gorm:"type:date;not null" json:"periodEnd"`
 
-	Emiten Emiten `gorm:"foreignKey:EmitenCode;references:Code"`
+	Entity Entity `gorm:"foreignKey:EntityID;references:ID" json:"entity,omitempty"`
 }
 
-func (Filing) TableName() string { return "filing" }
+func (Filing) TableName() string { return "filings" }

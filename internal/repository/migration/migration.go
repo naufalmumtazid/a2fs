@@ -32,23 +32,26 @@ func migrateInstance(db *gorm.DB) (*migrate.Migrate, error) {
 	if err != nil {
 		return nil, err
 	}
-	return migrate.NewWithDatabaseInstance("file://"+filepath.ToSlash(absoluteDir), "postgres", driver)
+	migrationURL := fmt.Sprintf("file://%s", filepath.ToSlash(absoluteDir))
+	fmt.Println("👉 Path migrasi aktif:", migrationURL) // Untuk debugging
+	return migrate.NewWithDatabaseInstance(migrationURL, "postgres", driver)
 }
 
 // Migrate applies pending explicit SQL migrations.
 func Migrate(db *gorm.DB) error {
 	m, err := migrateInstance(db)
 	if err != nil {
+		fmt.Printf("ERROR migrateInstance: %v\n", err) // Tambahkan ini
 		return err
 	}
 	defer m.Close()
 
 	if err := m.Up(); err != nil && !errors.Is(err, migrate.ErrNoChange) {
+		fmt.Printf("ERROR m.Up() GAGAL: %v\n", err) // Tambahkan ini agar error aslinya terlihat
 		return err
 	}
 	return nil
 }
-
 // Rollback applies the latest down migration.
 func Rollback(db *gorm.DB) error {
 	m, err := migrateInstance(db)
@@ -63,19 +66,14 @@ func Rollback(db *gorm.DB) error {
 	return nil
 }
 
-// Refresh drops all database objects managed by the PostgreSQL driver and reapplies migrations.
+// Refresh drops all database objects and reapplies migrations.
 func Refresh(db *gorm.DB) error {
-	m, err := migrateInstance(db)
-	if err != nil {
-		return err
+	// Drop schema public dan buat ulang untuk membersihkan database tanpa menutup koneksi
+	if err := db.Exec("DROP SCHEMA public CASCADE; CREATE SCHEMA public;").Error; err != nil {
+		return fmt.Errorf("gagal melakukan drop schema: %w", err)
 	}
 
-	if err := m.Drop(); err != nil {
-		m.Close()
-		return err
-	}
-	m.Close()
-
+	// Jalankan kembali migrasi dari awal
 	return Migrate(db)
 }
 
