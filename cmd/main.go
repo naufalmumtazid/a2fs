@@ -13,7 +13,8 @@ import (
 	"github.com/gin-gonic/gin"
 	"github.com/joho/godotenv"
 
-	"github.com/naufalmumtazid/a2fs/internal/idx"
+	"github.com/naufalmumtazid/a2fs/internal/idx/daytrade"
+	idx "github.com/naufalmumtazid/a2fs/internal/idx/fundamental"
 	"github.com/naufalmumtazid/a2fs/internal/repository"
 	"github.com/naufalmumtazid/a2fs/pkg/downloader"
 )
@@ -49,7 +50,27 @@ func main() {
 	// database -> API
 	handler := idx.NewHandler(ctx, service, repo)
 	r := gin.Default()
+	r.Use(func(c *gin.Context) {
+		origin := c.GetHeader("Origin")
+		if origin != "" {
+			c.Header("Access-Control-Allow-Origin", origin)
+			c.Header("Vary", "Origin")
+		}
+		c.Header("Access-Control-Allow-Methods", "GET, POST, OPTIONS")
+		c.Header("Access-Control-Allow-Headers", "Content-Type, Authorization")
+		if c.Request.Method == http.MethodOptions {
+			c.AbortWithStatus(http.StatusNoContent)
+			return
+		}
+		c.Next()
+	})
+
 	idx.RegisterRoutes(r, handler)
+
+	daytradeRepo := daytrade.NewRepository(db)
+	daytradeService := daytrade.NewService()
+	daytradeHandler := daytrade.NewHandler(ctx, daytradeService, daytradeRepo)
+	daytrade.RegisterRoutes(r, daytradeHandler)
 
 	port := os.Getenv("PORT")
 	if port == "" {

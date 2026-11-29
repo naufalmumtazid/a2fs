@@ -33,11 +33,6 @@ build-desktop:
 # Jalankan Next.js saja (di Terminal 1)
 run-web:
 	cd internal/ui/web && npm run dev
-
-# Jalankan WebView Go saja (di Terminal 2)
-run-desktop:
-	go run internal/ui/desktop/main.go
-
 # Jalankan aplikasi Go
 run:
 	go run cmd/main.go

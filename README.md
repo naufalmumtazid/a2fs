@@ -1,10 +1,12 @@
 # A2FS - Stock Research Software
 
+![Stock Preview](previews/stock.png)
+
 A2FS is a lightweight and automated stock research tool written in Go. It is designed to fetch, process, and analyze financial reports (such as XBRL data and soft copies of financial statements) directly from sources like the Indonesia Stock Exchange (IDX) to assist with fundamental analysis and research.
 
 ---
 
-## 🚀 Features
+## Features
 
 - **Automated Financial Report Scraping:** Fetches ZIP files containing XBRL and financial statements efficiently.
 - **Concurrent Processing:** Uses Go routines (`sync.WaitGroup`) to scrape multiple quarterly reports concurrently.
@@ -14,7 +16,7 @@ A2FS is a lightweight and automated stock research tool written in Go. It is des
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 - **Language:** [Go (Golang)](https://golang.org/)
 - **Database:** SQLite
@@ -53,7 +55,24 @@ go test -v ./...
 
 ---
 
-## 🤝 Contributing
+## Previews
+
+### Dashboard
+![Dashboard Preview](previews/dashboard.png)
+
+### Day Trade
+![Day Trade Preview](previews/daytrade.png)
+
+### Financials
+![Financials Preview](previews/financials.png)
+
+### Screener
+![Screener Preview](previews/screener.png)
+
+### Stock Analysis
+![Stock Preview](previews/stock.png)
+
+## Contributing
 
 Contributions are **welcome and appreciated**! Whether it's fixing bugs, adding new scrapers, improving financial data parsers, or enhancing documentation, feel free to jump in.
 
@@ -77,6 +96,73 @@ Please make sure your code passes existing tests and adheres to standard Go form
 
 ---
 
-## 📄 License
+## License
 
 This project is open-source and available under the [MIT License](LICENSE).
+
+---
+
+## API Endpoints
+
+Start the Go server with `make run`. The default port is `8080`.
+
+### Yahoo Finance daily prices
+
+Fetch Yahoo daily candles and upsert them into `daily_prices`:
+
+```bash
+curl -X POST http://localhost:8080/api/daytrade/prices/ingest \
+  -H 'Content-Type: application/json' \
+  -d '{"ticker":"BBRI","months":6}'
+```
+
+You can also provide an exact range:
+
+```bash
+curl -X POST http://localhost:8080/api/daytrade/prices/ingest \
+  -H 'Content-Type: application/json' \
+  -d '{"ticker":"BBRI.JK","from":"2026-01-01","to":"2026-11-28"}'
+```
+
+Check an ingestion job:
+
+```bash
+curl http://localhost:8080/api/daytrade/prices/ingest/JOB_ID
+```
+
+Read stored candles (newest first):
+
+```bash
+curl 'http://localhost:8080/api/daytrade/prices/BBRI?from=2026-01-01&to=2026-11-28&limit=500&offset=0'
+```
+
+`symbol` accepts either `BBRI` or `BBRI.JK` and is normalized to `BBRI` in the database.
+
+### IDX fundamental data
+
+Start a fundamental ingestion job:
+
+```bash
+curl -X POST http://localhost:8080/api/fundamental/ingest \
+  -H 'Content-Type: application/json' \
+  -d '{"codes":["AADI"],"year":2026,"periods":["Q1","H1","9M","Audit"]}'
+```
+
+Check progress and list stored filings/facts:
+
+```bash
+curl http://localhost:8080/api/fundamental/ingest/JOB_ID
+curl http://localhost:8080/api/fundamental/entities/AADI/filings
+curl 'http://localhost:8080/api/fundamental/filings/FILING_ID/facts?category=balance_sheet&concept=Revenue&limit=500&offset=0'
+```
+
+The original `/api/ingest`, `/api/entities/:code/filings`, and `/api/filings/:id/facts` routes remain available for backward compatibility.
+
+## Database
+
+Apply migrations with `make migrate` and roll back the latest migration with `make rollback`.
+
+- Daily OHLCV data: `daily_prices`
+- Issuer master data: `entities`
+- IDX filings: `filings`
+- XBRL facts: `facts`, taxonomy lookups in `concepts`, `namespaces`, `units`, `periods`, and `dimension_sets`
