@@ -10,7 +10,7 @@ CREATE TABLE filings (
     id            BIGSERIAL PRIMARY KEY,
     entity_id     INT         NOT NULL REFERENCES entities(id),
     fiscal_year   SMALLINT    NOT NULL,
-    report_type   VARCHAR(5)  NOT NULL CHECK (report_type IN ('Q1','H1','9M','FY')),
+    report_type   VARCHAR(5)  NOT NULL CHECK (report_type IN ('Q1','Q2','Q3','Q4')),
     period_end    DATE        NOT NULL,           -- e.g. 2026-03-31
     UNIQUE (entity_id, fiscal_year, report_type)
 );

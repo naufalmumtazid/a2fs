@@ -717,11 +717,11 @@ func ReportTypeFromIDX(period string) (string, error) {
 	case "TW1":
 		return "Q1", nil
 	case "TW2":
-		return "H1", nil
+		return "Q2", nil
 	case "TW3":
-		return "9M", nil
+		return "Q3", nil
 	case "AUDIT":
-		return "FY", nil
+		return "Q4", nil
 	}
 	return "", fmt.Errorf("unknown IDX period %q", period)
 }

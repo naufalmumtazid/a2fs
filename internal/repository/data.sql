@@ -22,13 +22,13 @@ CREATE TABLE IF NOT EXISTS emiten (
 );
 
 -- Satu baris = satu laporan keuangan, mis. "BRIS Q1 2026".
--- Laporan IDX bersifat kumulatif: Q2 = Jan-Jun, Q3 = Jan-Sep, FY = Jan-Des.
+-- Laporan IDX bersifat kumulatif: Q2 = Jan-Jun, Q3 = Jan-Sep, Q4 = Jan-Des.
 CREATE TABLE IF NOT EXISTS filing (
   id            bigserial PRIMARY KEY,              -- nomor otomatis (1, 2, 3, ...)
   emiten_code   text NOT NULL REFERENCES emiten(code),  -- harus ada di tabel emiten
   fiscal_year   int  NOT NULL,                      -- mis. 2026
   quarter       text NOT NULL
-                CHECK (quarter IN ('Q1','Q2','Q3','FY')),  -- hanya 4 nilai ini yang diizinkan
+                CHECK (quarter IN ('Q1','Q2','Q3','Q4')),  -- hanya 4 nilai ini yang diizinkan
   period_end    date NOT NULL,                      -- tanggal akhir periode, mis. 2026-03-31
   template      text NOT NULL DEFAULT 'unknown',    -- 'general' / 'financial' / 'unknown'
   roles         text[],                             -- kode role terdeteksi, mis. {1321000}
@@ -191,7 +191,7 @@ DO UPDATE SET value = EXCLUDED.value, unit = EXCLUDED.unit, filing_id = EXCLUDED
 --   Q1 murni = YTD Q1
 --   Q2 murni = YTD Q2 - YTD Q1
 --   Q3 murni = YTD Q3 - YTD Q2
---   Q4 murni = FY      - YTD Q3
+--   Q4 murni = Q4 YTD - YTD Q3
 -- Bila kuartal sebelumnya tidak ada datanya, hasilnya NULL (bukan angka salah).
 -- ---------------------------------------------------------------------
 CREATE OR REPLACE VIEW financials_quarterly AS
@@ -208,7 +208,7 @@ LEFT JOIN financials p                    -- p = baris kuartal sebelumnya (kalau
  AND p.metric_code = f.metric_code
  AND p.quarter = CASE f.quarter WHEN 'Q2' THEN 'Q1'
                                 WHEN 'Q3' THEN 'Q2'
-                                WHEN 'FY' THEN 'Q3' END;
+                                WHEN 'Q4' THEN 'Q3' END;
 
 -- ---------------------------------------------------------------------
 -- VIEW TTM (12 bulan terakhir) untuk metrik flow = jumlah 4 kuartal murni terakhir.

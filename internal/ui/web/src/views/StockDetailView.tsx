@@ -103,9 +103,9 @@ function buildDayRows(candles: Candle[], mode: DayMode): DayRow[] {
     .reverse();
 }
 
-// report_type di database: Q1 (3 bulan), H1 (6 bulan), 9M (9 bulan), FY (setahun penuh).
-const RANK: Record<string, number> = { Q1: 1, H1: 2, '9M': 3, FY: 4 };
-const isAnnualFiling = (f: Filing) => String(f.report_type).toUpperCase() === 'FY';
+// report_type di database menggunakan kuartal: Q1, Q2, Q3, dan Q4.
+const RANK: Record<string, number> = { Q1: 1, Q2: 2, Q3: 3, Q4: 4 };
+const isAnnualFiling = (f: Filing) => String(f.report_type).toUpperCase() === 'Q4';
 const periodRank = (f: Filing) => RANK[String(f.report_type).toUpperCase()] ?? 0;
 const filingLabel = (f: Filing) => `${f.report_type} ${f.fiscal_year}`;
 
@@ -448,7 +448,7 @@ function FinancialsModal({ code, filings, factsBy, loading, loaded, onClose }: {
   const [query, setQuery] = useState('');
   const [open, setOpen] = useState<Set<string>>(new Set());
 
-  // Kolom: terbaru di kiri. Annual = FY saja, Quarterly = semua (Q1, H1, 9M, FY). Angka interim bersifat kumulatif (YTD).
+  // Kolom: terbaru di kiri. Annual = Q4 saja, Quarterly = semua kuartal (Q1-Q4). Angka interim bersifat kumulatif (YTD).
   const cols = useMemo(() => {
     const list = filings.filter((f) => mode === 'Q' || isAnnualFiling(f));
     return [...list].sort((a, b) => Number(b.fiscal_year) - Number(a.fiscal_year) || periodRank(b) - periodRank(a));

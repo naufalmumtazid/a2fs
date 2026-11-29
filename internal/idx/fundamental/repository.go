@@ -22,7 +22,7 @@ const (
 type FilingMeta struct {
 	EntityCode string // "AADI"
 	FiscalYear int    // 2026
-	ReportType string // "Q1", "H1", "9M" or "FY"
+	ReportType string // "Q1", "Q2", "Q3" or "Q4"
 }
 
 // Fact is one classified XBRL fact, ready to be stored.

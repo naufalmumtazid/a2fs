@@ -145,7 +145,7 @@ Start a fundamental ingestion job:
 ```bash
 curl -X POST http://localhost:8080/api/fundamental/ingest \
   -H 'Content-Type: application/json' \
-  -d '{"codes":["AADI"],"year":2026,"periods":["Q1","H1","9M","Audit"]}'
+  -d '{"codes":["AADI"],"year":2026,"periods":["TW1","TW2","TW3","AUDIT"]}'
 ```
 
 Check progress and list stored filings/facts:
