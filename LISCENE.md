@@ -1,4 +1,4 @@
-MIT License
+itMIT License
 
 Copyright (c) 2026 A2FS
 
